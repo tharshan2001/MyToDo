@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.MyToDo" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/zoom_primary</item>
+        <item name="colorPrimaryVariant">@color/zoom_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/zoom_primary_light</item>
+        <item name="colorSecondaryVariant">@color/zoom_gradient_end</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Background -->
+        <item name="android:colorBackground">@color/zoom_background</item>
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/zoom_text_primary</item>
+        <item name="android:textColorSecondary">@color/zoom_text_secondary</item>
+        <!-- Fullscreen / safe area -->
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- FullScreen theme -->
+    <style name="Theme.MyToDo.FullScreen" parent="Theme.MyToDo">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+
+</resources>

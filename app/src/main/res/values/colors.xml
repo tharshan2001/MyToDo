@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Zoom Theme Colors -->
+    <color name="zoom_primary">#0E72ED</color>
+    <color name="zoom_primary_dark">#095BC4</color>
+    <color name="zoom_primary_light">#2D8CFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="zoom_background">#FFFFFF</color>
+    <color name="zoom_gradient_start">#0E72ED</color>
+    <color name="zoom_gradient_end">#2D8CFF</color>
+
+    <color name="zoom_text_primary">#222222</color>
+    <color name="zoom_text_secondary">#666666</color>
+    <color name="zoom_text_link">#0E72ED</color>
+    <color name="lightBlue">#BBDEFB</color>
+
+    <color name="zoom_error">#E74C3C</color>
+</resources>

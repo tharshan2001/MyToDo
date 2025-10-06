@@ -1,0 +1,25 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base gradient background -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#0E72ED"
+                android:endColor="#2D8CFF"
+                android:angle="45"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+    <!-- Glass/gloss overlay -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#66FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:angle="270"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+</layer-list>

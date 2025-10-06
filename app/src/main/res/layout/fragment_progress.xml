@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:padding="16dp"
+        android:background="@drawable/progress_card_bg">
+
+        <!-- Progress Text -->
+        <TextView
+            android:id="@+id/tvProgressText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your today's task almost done!"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"/>
+
+        <!-- View Task Button -->
+        <Button
+            android:id="@+id/btnViewTask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Tasks"
+            android:textStyle="bold"
+            android:textColor="@color/zoom_primary"
+            android:backgroundTint="@color/white"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentBottom="true"
+            android:paddingHorizontal="13dp"
+            android:paddingVertical="8dp"/>
+
+        <!-- Circular Progress -->
+        <TextView
+            android:id="@+id/progressCircular"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:text="85%"
+            android:textColor="@android:color/white"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/circular_progress_blue"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"/>
+
+        <!-- Progress Percent Text -->
+        <TextView
+            android:id="@+id/tvProgressPercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_above="@id/progressCircular"
+            android:layout_alignEnd="@id/progressCircular"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Horizontal Progress Bar -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvProgressText"
+            android:layout_alignStart="@id/tvProgressText"
+            android:layout_marginTop="16dp"
+            android:indeterminate="false"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="@color/white" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

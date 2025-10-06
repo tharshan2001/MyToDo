@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@drawable/bg_gradient"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Header Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Task"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/zoom_primary"
+            android:paddingBottom="8dp"
+            android:paddingTop="16dp"
+            android:layout_gravity="center_horizontal"
+            android:letterSpacing="0.02"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fill in the details below to create a new task"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="32dp"/>
+
+        <!-- Title Field -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Title *"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="4dp"
+            android:paddingTop="8dp"/>
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Enter task title"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_bg_enhanced"
+            android:textSize="16sp"
+            android:maxLines="1"
+            android:drawableStart="@drawable/ic_title"
+            android:drawablePadding="12dp"/>
+
+        <!-- Description Field -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="4dp"
+            android:paddingTop="16dp"/>
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:hint="Describe your task..."
+            android:padding="16dp"
+            android:background="@drawable/edittext_bg_enhanced"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:textSize="16sp"
+            android:maxLines="5"/>
+
+        <!-- Due Date Field -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Due Date *"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="4dp"
+            android:paddingTop="16px"/>
+
+        <EditText
+            android:id="@+id/etDueDate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Select due date"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_bg_enhanced"
+            android:focusable="false"
+            android:clickable="true"
+            android:textSize="16sp"
+            android:drawableStart="@drawable/ic_calendar"
+            android:drawablePadding="12dp"
+            android:drawableEnd="@drawable/ic_arrow_drop_down"/>
+
+        <!-- Category Field -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="4dp"
+            android:paddingTop="16dp"/>
+
+        <EditText
+            android:id="@+id/etCategory"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Select category"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_bg_enhanced"
+            android:textSize="16sp"
+            android:drawableStart="@drawable/ic_category"
+            android:drawablePadding="12dp"
+            android:drawableEnd="@drawable/ic_arrow_drop_down"/>
+
+        <!-- Tags Field -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tags"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="4dp"
+            android:paddingTop="16dp"/>
+
+        <EditText
+            android:id="@+id/etTags"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="e.g., urgent, personal, work"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_bg_enhanced"
+            android:textSize="16sp"
+            android:drawableStart="@drawable/ic_tags"
+            android:drawablePadding="12dp"/>
+
+        <!-- Add Task Button -->
+        <Button
+            android:id="@+id/btnAddTask"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Add Task"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/btn_primary_enhanced"
+            android:textColor="@color/white"
+            android:stateListAnimator="@null"
+            android:elevation="4dp"/>
+
+        <!-- Optional: Character counter for description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:gravity="end"
+            android:paddingTop="4dp"
+            android:paddingEnd="4dp"/>
+
+    </LinearLayout>
+</ScrollView>
